@@ -1,0 +1,5 @@
+{
+  "name": "FreshStock AI",
+  "description": "AI-powered restaurant inventory and cost management platform. Track waste, analyze price fluctuations, and optimize menu pricing.",
+  "requestFramePermissions": ["camera"]
+}
